@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Contacto - Maison de Cosmétique</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Maison de Cosmétique</h1>
+    <p>Contacto</p>
+</header>
+
+
+<nav>
+    <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contacto.html" class="activo">Contacto</a></li>
+    </ul>
+</nav>
+
+<main>
+    <section>
+        <h2>Formulario de contacto</h2>
+
+        <img src="../img/contacto.png" 
+             alt="Imagen de contacto de Maison de Cosmétique">
+
+        <form action="#" method="post">
+
+            <div class="campo">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+            </div>
+
+            <div class="campo">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="campo">
+                <label for="tipo">Tipo de consulta:</label>
+                <select id="tipo" name="tipo" required>
+                    <option value="">Selecciona una opción</option>
+                    <option value="informacion">Información</option>
+                    <option value="pedido">Pedido</option>
+                    <option value="soport">Soport</option>
+                </select>
+            </div>
+
+            <div class="campo">
+                <p>¿Cómo nos conociste?</p>
+                <label>
+                    <input type="radio" name="origen" value="redes" required> Redes sociales
+                </label>
+                <label>
+                    <input type="radio" name="origen" value="web"> Web, conocidos
+                </label>
+            </div>
+
+            <div class="campo">
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+            </div>
+
+            <button type="submit" class="btn-enviar">Enviar mensaje</button>
+
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Maison de Cosmétique</p>
+</footer>
+
+</body>
+</html>
+

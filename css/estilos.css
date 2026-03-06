@@ -1,0 +1,335 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f4ee;
+    color: #333;
+}
+
+/* HEADER Y NAV */
+header {
+    background: #edd1d1;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+nav {
+    background-color: #f3ecea;
+    padding: 13px 21px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav ul {
+    display: flex;
+    gap: 17px;
+    list-style: none;
+}
+
+nav a {
+    text-decoration: none;
+    color: #3a3a3a;
+    font-weight: 600;
+    padding: 6px 13px;
+    border-radius: 21px;
+}
+
+nav a:hover,
+nav a.activo {
+    background-color: #e9dcdc;
+}
+
+/* CONTENIDO */
+main {
+    padding: 30px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+/* PRODUCTOS */
+.productos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(221px, 1fr));
+    gap: 25px;
+}
+
+.producto {
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    border: 1px solid #dbd2d2;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.producto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+
+.producto img {
+    width: 100px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
+
+/* BLOG */
+.post {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #d2c1c1;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.post h3 {
+    margin-bottom: 10px;
+}
+
+/* VIDEOS */
+.videos-rutinas {
+    margin: 40px 0;
+}
+
+.videos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+    justify-items: center;
+}
+
+.video-card {
+    background-color: white;
+    border-radius: 15px;
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #e6dcdc;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.video-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+
+.video-card video {
+    width: 100%;
+    max-width: 220px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    border-top: 1px solid #e7e6e6;
+    background: white;
+    margin-top: 40px;
+}
+
+/* BOTÓN ARRIBA */
+.btn-arriba {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #302626;
+    color: #fff;
+    padding: 10px 14px;
+    border-radius: 999px;
+    text-deCoration: none;
+    font-weight: 600;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    z-index: 1000;
+}
+
+.btn-arriba:hover {
+    opacity: 0.9;
+}
+/* TABLAS BONITAS */
+table {
+    width: 100%;
+    border-collapse: colLapse;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+    margin: 20px 0;
+}
+
+table th {
+    background-color: #f3ecea;
+    padding: 12px;
+    text-align: left;
+    font-weight: 600;
+    border-bottom: 1px solid #ddd;
+}
+
+table td {
+    padding: 13px;
+    border-bottom: 1px solid #eee;
+}
+
+table tr:hover {
+    background-color: #faf4f2;
+}
+/* VIDEO DESTACADO EN INICIO */
+.video-destacado {
+    margin: 40px 0;
+    text-align: center;
+}
+
+.video-inicio {
+    max-width: 322px;
+    margin: 0 auto;
+}
+
+.video-inicio video {
+    width: 100%;
+    border-radius: 12px;
+}
+/* ===== BLOG: VÍDEOS ESTILO TARJETAS COMO PRODUCTOS ===== */
+
+.videos-rutinas {
+    margin: 40px 0;
+}
+
+.videos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.video-card {
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.video-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(3, 2, 2, 0.15);
+}
+
+.video-card video {
+    width: 100%;
+    max-width: 220px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.post {
+    background: #f1eded;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #e6dcdc;
+    margin-bottom: 20px;
+}
+/* ===== FORMULARIO PROFESIONAL ===== */
+
+.campo {
+    margin-bottom: 18px;
+    display: flex;
+    flex-direction: column;
+}
+
+.campo label {
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+    outline: none;
+    border-color: #ceb4b4;
+    box-shadow: 0 0 5px rgba(212, 181, 181, 0.5);
+}
+
+.btn-enviar {
+    background-color: #3a2f2f;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.btn-enviar:hover {
+    background-color: #5f4a4a;
+}
+.btn-principal {
+    background: #3a2f2f;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+}
+/* ===== SOBRE NOSOTROS ===== */
+
+.sobre {
+    margin-bottom: 50px;
+}
+
+.valores-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 21px;
+}
+
+.valor {
+    background: #e3c1c1;
+    padding: 21px;
+    border-radius: 15px;
+    border: 1px solid #ffeff6;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.valor:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+.post-contenido{
+    display: flex;
+    gap: 35px;
+    align-items: center;
+}
+.post{
+    flex: 1; 
+}
+.imagen img{
+    width: 302px;
+    border-radius: 13px;
+}
